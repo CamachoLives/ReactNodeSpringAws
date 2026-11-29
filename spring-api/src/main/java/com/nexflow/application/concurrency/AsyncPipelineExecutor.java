@@ -36,12 +36,13 @@ public class AsyncPipelineExecutor {
      * Ejecuta el pipeline completo de forma asíncrona.
      * Retorna CompletableFuture para no bloquear el hilo del llamador.
      */
-    
+
     @Async("pipelineThreadPool")
     public CompletableFuture<Long> executeAsync(Pipeline pipeline, List<DataRecord> records) {
         log.info("Iniciando pipeline async: {} con {} registros en hilo: {}",
                 pipeline.getName(), records.size(), Thread.currentThread().getName());
 
+                
         return CompletableFuture
                 .supplyAsync(() -> validate(records), pipelineThreadPool)
                 .thenApplyAsync(this::normalize, pipelineThreadPool)

@@ -37,6 +37,7 @@ public class AsyncPipelineExecutor {
      * Retorna CompletableFuture para no bloquear el hilo del llamador.
      */
 
+    
     @Async("pipelineThreadPool")
     public CompletableFuture<Long> executeAsync(Pipeline pipeline, List<DataRecord> records) {
         log.info("Iniciando pipeline async: {} con {} registros en hilo: {}",

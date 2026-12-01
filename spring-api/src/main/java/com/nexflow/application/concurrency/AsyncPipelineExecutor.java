@@ -42,7 +42,6 @@ public class AsyncPipelineExecutor {
     public CompletableFuture<Long> executeAsync(Pipeline pipeline, List<DataRecord> records) {
         log.info("Iniciando pipeline async: {} con {} registros en hilo: {}",
                 pipeline.getName(), records.size(), Thread.currentThread().getName());
-
                 
         return CompletableFuture
                 .supplyAsync(() -> validate(records), pipelineThreadPool)

@@ -23,6 +23,7 @@ import java.util.concurrent.ExecutorService;
  *
  * Patrón: Pipeline asíncrono (validate → normalize → enrich → save)
  */
+
 @Component
 @RequiredArgsConstructor
 public class AsyncPipelineExecutor {
@@ -37,7 +38,7 @@ public class AsyncPipelineExecutor {
      * Retorna CompletableFuture para no bloquear el hilo del llamador.
      */
 
-    
+
     @Async("pipelineThreadPool")
     public CompletableFuture<Long> executeAsync(Pipeline pipeline, List<DataRecord> records) {
         log.info("Iniciando pipeline async: {} con {} registros en hilo: {}",

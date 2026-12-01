@@ -56,7 +56,7 @@ public class AsyncPipelineExecutor {
     /**
      * Ejecuta múltiples pipelines en PARALELO — paralelismo real con fork/join
      */
-    
+
     public List<CompletableFuture<Long>> executeParallel(
             List<Pipeline> pipelines, List<List<DataRecord>> recordBatches) {
 
@@ -73,6 +73,7 @@ public class AsyncPipelineExecutor {
     /**
      * Espera todos los futuros y agrega resultados (programación funcional + concurrencia)
      */
+    
     public long awaitAll(List<CompletableFuture<Long>> futures) {
         return futures.stream()
                 .mapToLong(CompletableFuture::join) // bloquea hasta completar cada uno

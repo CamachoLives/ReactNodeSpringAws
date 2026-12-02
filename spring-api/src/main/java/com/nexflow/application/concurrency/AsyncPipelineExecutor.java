@@ -1,5 +1,4 @@
 package com.nexflow.application.concurrency;
-
 import com.nexflow.application.factory.ProcessorFactory;
 import com.nexflow.domain.entity.DataRecord;
 import com.nexflow.domain.entity.Pipeline;

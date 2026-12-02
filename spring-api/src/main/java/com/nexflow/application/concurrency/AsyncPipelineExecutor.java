@@ -73,7 +73,6 @@ public class AsyncPipelineExecutor {
     /**
      * Espera todos los futuros y agrega resultados (programación funcional + concurrencia)
      */
-
     public long awaitAll(List<CompletableFuture<Long>> futures) {
         return futures.stream()
                 .mapToLong(CompletableFuture::join) // bloquea hasta completar cada uno

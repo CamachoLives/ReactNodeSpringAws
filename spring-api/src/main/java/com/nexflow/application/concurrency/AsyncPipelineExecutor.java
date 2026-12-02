@@ -22,7 +22,6 @@ import java.util.concurrent.ExecutorService;
  *
  * Patrón: Pipeline asíncrono (validate → normalize → enrich → save)
  */
-
 @Component
 @RequiredArgsConstructor
 public class AsyncPipelineExecutor {

@@ -1,4 +1,5 @@
 package com.nexflow.application.concurrency;
+
 import com.nexflow.application.factory.ProcessorFactory;
 import com.nexflow.domain.entity.DataRecord;
 import com.nexflow.domain.entity.Pipeline;
@@ -35,7 +36,7 @@ public class AsyncPipelineExecutor {
      * Ejecuta el pipeline completo de forma asíncrona.
      * Retorna CompletableFuture para no bloquear el hilo del llamador.
      */
-    
+
     @Async("pipelineThreadPool")
     public CompletableFuture<Long> executeAsync(Pipeline pipeline, List<DataRecord> records) {
         log.info("Iniciando pipeline async: {} con {} registros en hilo: {}",

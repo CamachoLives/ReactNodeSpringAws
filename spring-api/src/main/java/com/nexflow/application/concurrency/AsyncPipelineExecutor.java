@@ -24,11 +24,10 @@ import java.util.concurrent.ExecutorService;
  * Patrón: Pipeline asíncrono (validate → normalize → enrich → save)
  */
 
-
 @Component
 @RequiredArgsConstructor
 public class AsyncPipelineExecutor {
-    
+
     private static final Logger log = LoggerFactory.getLogger(AsyncPipelineExecutor.class);
     private final ProcessorFactory processorFactory;
     private final DataRecordRepository dataRecordRepository;

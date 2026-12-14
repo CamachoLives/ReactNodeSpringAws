@@ -13,7 +13,6 @@ import java.util.List;
 import java.util.concurrent.CompletableFuture;
 import java.util.concurrent.ExecutorService;
 
-
 /**
  * CONCURRENCIA Y PARALELISMO en Java
  *
@@ -23,7 +22,6 @@ import java.util.concurrent.ExecutorService;
  *
  * Patrón: Pipeline asíncrono (validate → normalize → enrich → save)
  */
-
 
 @Component
 @RequiredArgsConstructor

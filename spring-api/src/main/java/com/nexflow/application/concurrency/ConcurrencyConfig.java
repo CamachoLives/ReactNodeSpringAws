@@ -22,6 +22,7 @@ public class ConcurrencyConfig {
      * maxPoolSize   = coreSize * 2 para picos
      * queueCapacity = cola de tareas pendientes
      */
+    
     @Bean(name = "pipelineThreadPool")
     public ThreadPoolTaskExecutor pipelineTaskExecutor() {
         int cores = Runtime.getRuntime().availableProcessors();

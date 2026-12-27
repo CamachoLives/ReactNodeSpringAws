@@ -13,7 +13,6 @@ import java.util.concurrent.Executors;
  * ThreadPoolTaskExecutor: pool clásico configurable para CPU-bound.
  */
 
-
 @Configuration
 @EnableAsync
 public class ConcurrencyConfig {

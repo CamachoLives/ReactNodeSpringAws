@@ -11,6 +11,7 @@ import java.util.concurrent.Executors;
  * Virtual Threads (Java 21): hilos ligeros del Project Loom para I/O intensivo.
  * ThreadPoolTaskExecutor: pool clásico configurable para CPU-bound.
  */
+
 @Configuration
 @EnableAsync
 public class ConcurrencyConfig {

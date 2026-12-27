@@ -50,7 +50,6 @@ public class ConcurrencyConfig {
     /**
      * Pool dedicado para operaciones de escritura batch en DB
      */
-    
     @Bean(name = "dbWritePool")
     public ExecutorService dbWriteExecutor() {
         int cores = Runtime.getRuntime().availableProcessors();

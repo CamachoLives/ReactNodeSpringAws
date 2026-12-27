@@ -6,6 +6,7 @@ import org.springframework.scheduling.concurrent.ThreadPoolTaskExecutor;
 import java.util.concurrent.ExecutorService;
 import java.util.concurrent.Executors;
 
+
 /**
  * Configuración del pool de hilos.
  * Virtual Threads (Java 21): hilos ligeros del Project Loom para I/O intensivo.

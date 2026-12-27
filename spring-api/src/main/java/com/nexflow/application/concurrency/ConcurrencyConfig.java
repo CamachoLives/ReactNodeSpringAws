@@ -22,7 +22,7 @@ public class ConcurrencyConfig {
      * maxPoolSize   = coreSize * 2 para picos
      * queueCapacity = cola de tareas pendientes
      */
-    
+
     @Bean(name = "pipelineThreadPool")
     public ThreadPoolTaskExecutor pipelineTaskExecutor() {
         int cores = Runtime.getRuntime().availableProcessors();
@@ -41,6 +41,7 @@ public class ConcurrencyConfig {
      * Virtual Threads (Java 21 / Project Loom) para I/O intensivo (AWS SDK, DB).
      * Millones de hilos virtuales con overhead mínimo comparado con hilos del OS.
      */
+    
     @Bean(name = "virtualThreadPool")
     public ExecutorService virtualThreadExecutor() {
         return Executors.newVirtualThreadPerTaskExecutor();

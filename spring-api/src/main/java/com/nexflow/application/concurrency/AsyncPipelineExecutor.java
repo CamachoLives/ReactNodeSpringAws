@@ -54,6 +54,7 @@ public class AsyncPipelineExecutor {
     /**
      * Ejecuta múltiples pipelines en PARALELO — paralelismo real con fork/join
      */
+    
     public List<CompletableFuture<Long>> executeParallel(
             List<Pipeline> pipelines, List<List<DataRecord>> recordBatches) {
 

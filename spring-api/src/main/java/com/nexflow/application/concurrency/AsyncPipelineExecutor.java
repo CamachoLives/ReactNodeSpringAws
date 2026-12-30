@@ -33,7 +33,6 @@ public class AsyncPipelineExecutor {
     private final DataRecordRepository dataRecordRepository;
     private final ExecutorService pipelineThreadPool;
 
-
     /**
      * Ejecuta el pipeline completo de forma asíncrona.
      * Retorna CompletableFuture para no bloquear el hilo del llamador.

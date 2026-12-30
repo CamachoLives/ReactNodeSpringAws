@@ -38,7 +38,7 @@ public class AsyncPipelineExecutor {
      * Ejecuta el pipeline completo de forma asíncrona.
      * Retorna CompletableFuture para no bloquear el hilo del llamador.
      */
-    
+
 
     @Async("pipelineThreadPool")
     public CompletableFuture<Long> executeAsync(Pipeline pipeline, List<DataRecord> records) {
@@ -55,6 +55,7 @@ public class AsyncPipelineExecutor {
                 });
     }
 
+    
     /**
      * Ejecuta múltiples pipelines en PARALELO — paralelismo real con fork/join
      */

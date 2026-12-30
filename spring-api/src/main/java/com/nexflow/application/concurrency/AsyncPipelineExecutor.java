@@ -19,6 +19,7 @@ import java.util.concurrent.ExecutorService;
  * ExecutorService  — pool de hilos controlado
  * Parallel Streams — paralelismo automático en colecciones
  *
+ * 
  * Patrón: Pipeline asíncrono (validate → normalize → enrich → save)
  */
 

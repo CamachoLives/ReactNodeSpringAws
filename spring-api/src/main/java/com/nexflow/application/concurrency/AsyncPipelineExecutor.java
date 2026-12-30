@@ -15,7 +15,6 @@ import java.util.concurrent.ExecutorService;
 
 /**
  * CONCURRENCIA Y PARALELISMO en Java
- *
  * CompletableFuture — programación asíncrona no bloqueante
  * ExecutorService  — pool de hilos controlado
  * Parallel Streams — paralelismo automático en colecciones
